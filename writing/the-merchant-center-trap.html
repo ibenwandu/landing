@@ -1,12 +1,12 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Merchant Center trap: eleven products, zero barcodes — Ibe Nwandu</title>
+<title>The Merchant Center trap: eleven products, zero barcodes â€” Ibe Nwandu</title>
 <link rel="icon" href="data:,">
 <meta name="description" content="The Merchant Center trap: eleven products, zero barcodes">
-<link rel="alternate" type="application/rss+xml" title="Ibe Nwandu — writing" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Ibe Nwandu â€” writing" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
@@ -32,13 +32,14 @@
   <div class="meta">11 November 2026</div>
 
 <p>For months, a small Shopify store had eighty-three listings in Google Merchant Center, all marked <em>Limited</em>, and zero clicks. The products existed. They were in stock. The storefront looked fine. The cause was one empty field, repeated eleven times.</p>
-<p>Google marks branded products as Limited when the feed lacks unique product identifiers: a GTIN/MPN pair, or a brand with enough information to trust the identity. The store had eleven products — rope leashes, knitwear, candles — and none carried a barcode. The SKU was a generated Shopify id, not a manufacturer part number. So no product could be matched, and no free listing was served.</p>
+<p>Google marks branded products as Limited when the feed lacks unique product identifiers: a GTIN/MPN pair, or a brand with enough information to trust the identity. The store had eleven products â€” rope leashes, knitwear, candles â€” and none carried a barcode. The SKU was a generated Shopify id, not a manufacturer part number. So no product could be matched, and no free listing was served.</p>
 <h2>The fix is administrative, not creative</h2>
-<p>For each product: set the brand, add the barcode where the supplier has one, use the supplier's SKU as the MPN, and for genuinely handmade items declare <code>identifier_exists=false</code> instead of inventing an identifier. Then reconcile the feed count with the catalogue (83 feed items, 11 live products — a stale feed is its own trap) and request a re-review.</p>
+<p>For each product: set the brand, add the barcode where the supplier has one, use the supplier's SKU as the MPN, and for genuinely handmade items declare <code>identifier_exists=false</code> instead of inventing an identifier. Then reconcile the feed count with the catalogue (83 feed items, 11 live products â€” a stale feed is its own trap) and request a re-review.</p>
 <p>None of that is marketing. It is switch-flipping. But it is the difference between a store that can be discovered and one that cannot, and it is invisible unless someone looks at the feed instead of the design.</p>
 <p>The broader lesson: distribution problems are often data problems wearing a design costume. Before writing a single post or pin, check whether the platform can see the product at all.</p>
 <p>I built a free public-data scorecard that catches this class of problem: <a href="https://shipreadyscore.com">shipreadyscore.com</a>.</p>
-  <div class="note">Ibe Nwandu builds AI systems and small products in Toronto. <a href="/">Index of work</a> · <a href="/writing/">All writing</a> · <a href="/feed.xml">RSS</a></div>
+  <div class="note">Ibe Nwandu builds AI systems and small products in Toronto. <a href="/">Index of work</a> Â· <a href="/writing/">All writing</a> Â· <a href="/feed.xml">RSS</a></div>
 </div>
+<script src="/hit.js" defer></script>
 </body>
 </html>

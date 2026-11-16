@@ -1,9 +1,9 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Algo Desk Monitor — TikTok authorization</title>
+<title>Algo Desk Monitor â€” TikTok authorization</title>
 <style>
   :root { color-scheme: light dark; }
   body { max-width: 680px; margin: 0 auto; padding: 48px 20px; line-height: 1.6;
@@ -21,7 +21,7 @@
 <h1>TikTok authorization</h1>
 <div id="ok" style="display:none">
   <p>Copy this authorization code and paste it into the <strong>Algo Desk Monitor</strong> prompt in your terminal:</p>
-  <div class="box" id="code">—</div>
+  <div class="box" id="code">â€”</div>
   <button id="copy">Copy code</button>
   <p class="muted">You can close this tab after copying. The code expires in a few minutes.</p>
 </div>
@@ -37,7 +37,7 @@
     document.getElementById("code").textContent = code;
     document.getElementById("copy").onclick = function () {
       navigator.clipboard.writeText(code).then(function () {
-        document.getElementById("copy").textContent = "Copied ✓";
+        document.getElementById("copy").textContent = "Copied âœ“";
       });
     };
   } else {
@@ -46,5 +46,6 @@
     if (e) document.getElementById("errdetail").textContent = e + (d ? ": " + d : "");
   }
 </script>
+<script src="/hit.js" defer></script>
 </body>
 </html>
